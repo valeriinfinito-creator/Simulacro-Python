@@ -1,0 +1,4 @@
+prestamo_id,equipo_id,nombre_equipo,usuario_prestatario,tipo_usuario,dias_autorizados,dias_reales_usados,retraso,estado,mes,anio
+1,3,Computador Lenovo,Valeria,ESTUDIANTE,3,1,NO,DEVUELTO,11,2025
+2,1,Laptop Dell XPS,Valeria,ESTUDIANTE,3,4,SI,DEVUELTO,11,2025
+3,1,Laptop Dell XPS,Valeria,ESTUDIANTE,3,-1,NO,DEVUELTO,11,2025

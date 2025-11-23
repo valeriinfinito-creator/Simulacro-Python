@@ -1,0 +1,4 @@
+equipo_id,nombre_equipo,categoria,estado_actual,fecha_registro,descripcion
+1,Laptop Dell XPS,laptops,DISPONIBLE,2025-01-10,Portátil para desarrollo
+2,Tablet Samsung,tablets,DISPONIBLE,2025-02-12,Para pruebas móviles
+3,Computador Lenovo,Tecnología,DISPONIBLE,2025-11-22,Computador lenovo iCore 9 ultra

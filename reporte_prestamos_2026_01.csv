@@ -1,0 +1,2 @@
+prestamo_id,equipo_id,nombre_equipo,usuario_prestatario,tipo_usuario,dias_autorizados,dias_reales_usados,retraso,estado,mes,anio
+5,1,Laptop Dell XPS,val,ADMINISTRATIVO,8,5,NO,DEVUELTO,1,2026
