@@ -2,7 +2,6 @@
 import csv
 from getpass import getpass
 import os
-import sys
 
 USUARIOS_CSV = 'usuarios.csv'
 
@@ -31,4 +30,4 @@ def login():
             intentos += 1
             print(f'Credenciales incorrectas. Intentos: {intentos}/3')
     print('Máximo de intentos alcanzado. Saliendo')
-    sys.exit()
+    return False
